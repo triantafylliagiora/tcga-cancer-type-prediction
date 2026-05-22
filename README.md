@@ -44,8 +44,9 @@ This project's idea is to use neural networks for cancer classification, a well-
     - normalization
     - variance filtering
     - dimensionality reduction (PCA) 
-- Design and experiment with feed-forward neural network (FNN)
-- Evaluate performance
+- Design and experiment with a feed-forward neural network (FNN)
+- Design and experiment with a Transformer
+- Evaluate performance and compare
 
 [Back to top](#readme-top)
 
@@ -83,6 +84,7 @@ cd dl-cancer-prediction
 ## Usage
 
 - Follow the Installation instructions.
+- Open the file in Jupyter Notebook.
 - Run it.
 
 [Back to top](#readme-top)
