@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (download with src/tcga_download_dataset_script.R)
+*.csv
